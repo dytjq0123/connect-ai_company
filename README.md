@@ -1,106 +1,106 @@
 <p align="center">
-  <img src="assets/icon.png" width="120" alt="Connect AI Logo" />
+  <img src="assets/icon.png" width="120" alt="뉴런 스튜디오 Logo" />
 </p>
 
-<h1 align="center">Connect AI v2 (P-Reinforce)</h1>
+<h1 align="center">뉴런 스튜디오 (Neuron Studio)</h1>
 
 <p align="center">
-  <strong>100% Local · 100% Offline · Autonomous Knowledge Engine</strong><br/>
-  VS Code / Cursor 확장 프로그램으로, 당신의 낡은 IDE를 최상위 에이전트 대학(A.U)의 심장으로 진화시킵니다.
+  <strong>AI 자동화 유튜브 스튜디오 · 100% Local · 100% Offline · 무료</strong><br/>
+  VS Code / Cursor 확장 프로그램. CEO 아래 7명의 AI 에이전트가 한 팀으로,<br/>
+  <strong>주 5편 자동 영상 → 구독 10만</strong>을 향해 24시간 일하는 1인 유튜브 스튜디오 OS.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.1.30-blue" alt="version" />
+  <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="version" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="license" />
-  <img src="https://img.shields.io/badge/integration-Agent_University-purple" alt="integration" />
+  <img src="https://img.shields.io/badge/team-7_AI_Agents-purple" alt="team" />
   <img src="https://img.shields.io/badge/engine-Ollama%20%7C%20LM%20Studio-orange" alt="engine" />
 </p>
 
 ---
 
-## 🌟 Overview: The P-Reinforce Architecture
+## 🌟 Overview
 
-Connect AI v2.1.30은 단순한 코딩 에이전트를 넘어섭니다. **P-Reinforce 아키텍처**를 기반으로 설계된 이 에이전트는 사용자의 모든 정보와 지시를 받아들여 **스스로 의미를 분석하고, 폴더를 생성하고, 마크다운 위키 파일로 정리하여 클라우드에 자동 백업**하는 자율 지식 정원사(Autonomous Gardener)입니다.
+뉴런 스튜디오는 1인 유튜브 크리에이터를 위한 **AI 자동화 스튜디오**입니다.
+내 지식·결정 로그·메모리를 컨텍스트로, CEO가 작업을 분배하고 전문 에이전트들이
+기획 → 스크립트 → BGM → 썸네일 → 운영 → 수익화까지 한 파이프라인으로 굴립니다.
+모든 연산은 로컬(Ollama / LM Studio)에서 일어나며, 회사의 두뇌는 깃허브에 자동 백업됩니다.
+
+---
+
+## 👥 The Team (에이전트 팀)
+
+| 에이전트 | 역할 | 담당 |
+|:--|:--|:--|
+| 🧭 **CEO** | Chief Executive Agent | 오케스트레이션·작업 분해·다음 액션 결정 |
+| 📺 **레오** | Head of YouTube | 트렌드 분석·영상 기획서·제목·후크·구조 |
+| ✍️ **Writer** | Copywriter | 풀 스크립트·후크·캡션·CTA |
+| 🎵 **루나** | Sound Director | 영상 BGM 자동 생성(로컬 모델)·영상 합성 |
+| 🎨 **Designer** | Lead Designer | 썸네일 컨셉 3안·브랜드 비주얼 시스템 |
+| 📱 **영숙** | Personal Assistant | 일정·업로드·데일리 브리핑·텔레그램 보고 |
+| 💼 **현빈** | Head of Business | 수익화 모델·가격 전략·KPI 설계 |
 
 ---
 
 ## ⚡ Core Features
 
-### 1. 🧠 Agent University (A.U) 완벽 연동
-Agent University 웹 플랫폼과 실시간으로 통신합니다. 
-웹에서 버튼 한 번 누르는 즉시, 로컬 VS Code의 `4825` 포트를 통해 프리미엄 브레인 팩(Premium Brain Pack) 지식이 로컬 인공지능 뇌(`~/.connect-ai-brain`)에 자동 주입되어 신경망을 확장합니다.
+### 1. 🎬 영상 제작 파이프라인 자동화
+기획(레오) → 스크립트(Writer) → BGM(루나) → 썸네일(Designer) → 업로드/운영(영숙) → 수익화(현빈)를
+한 흐름으로 연결합니다. CEO가 명령을 분해해 알맞은 에이전트에게 라우팅합니다.
 
-### 2. 📂 자율 지식 구조화 (Zero-Interaction Styling)
-유저가 던져주는 원시 데이터(Raw Data)를 에이전트가 스스로 판단해 `10_Wiki`, `00_Raw`, `🚀 Skills` 와 같은 완벽한 P-Reinforce 템플릿 규격의 Markdown 파일로 분할-조립하여 저장합니다.
+### 2. 🧠 제2의 두뇌 (Second Brain)
+내 지식 폴더(`~/.connect-ai-brain`)의 `.md` 파일이 에이전트의 컨텍스트가 됩니다.
+자료가 쌓일수록 기획·스크립트·썸네일 품질이 올라갑니다.
 
-### 3. ☁️ 클라우드 동기화 (Auto-Git Sync 100%)
-로컬 PC에서 파일 생성이 일어나는 순간, 에이전트가 스스로 GitHub 저장소에 `git add`, `commit`, `push`를 수행합니다. 
-마스터는 이제 지루한 푸시 커맨드를 입력할 필요가 없습니다.
+### 3. ☁️ 클라우드 동기화 (Auto-Git Sync)
+파일 생성 즉시 에이전트가 스스로 `git add · commit · push`를 수행합니다.
 
-### 4. 🔗 설치형 모델 자동 감지 (Dynamic Model Detection)
-Ollama 또는 LM Studio에 설치된 모델을 내부 API(`v1/models`)를 호출하여 자동 감지하고, UI의 스위치 보드(드롭다운)에 연결합니다. 어떤 모델을 쓸지 번거롭게 입력하지 마십시오.
+### 4. 🌞 24시간 자율 사이클
+자리를 비우면 CEO가 회사 목표·각 에이전트 개인 목표를 검토해 자동으로 다음 한 스텝을 실행합니다.
 
----
-
-## ⚒️ Agent Capabilities (에이전트 권한)
-
-로컬 머신의 파일 시스템과 터미널에 대한 통제권을 인공지능에게 부여합니다. (100% 안전한 권한 승인 기반)
-
-| Action | Description |
-|:--|:--|
-| **📄 Create Files** | 새로운 파일과 폴더를 생성합니다 |
-| **✏️ Edit Files** | 기존 파일 내의 코드를 수정합니다 |
-| **🗑️ Delete Files** | 불필요한 파일을 즉각 파쇄합니다 |
-| **📖 Read Files** | 마스터의 프로젝트 파일을 읽어 맥락을 파악합니다 |
-| **📂 Browse Directories** | 디렉토리 구조를 분석합니다 |
-| **🖥️ Run Commands** | `npm run build`, `git push` 등 터미널 명령을 수행합니다 |
+### 5. 🔗 설치형 모델 자동 감지
+Ollama / LM Studio에 설치된 모델을 자동 감지해 드롭다운에 연결합니다.
 
 ---
 
 ## 📥 Installation (설치 방법)
 
-### A.U 멤버십 유저 (Recommended)
-1. 상단 탭의 [Releases](https://github.com/wonseokjung/connect-ai/releases) 메뉴로 진입.
-2. 최신 `v2.1.30.vsix` 파일을 다운로드.
-3. VS Code 에서 `Cmd+Shift+P` → **Extensions: Install from VSIX** → 다운받은 파일 선택
-
-### 개발자 빌드 (Build from Source)
+### 빌드해서 설치 (Build from Source)
 ```bash
-git clone https://github.com/wonseokjung/connect-ai.git
-cd connect-ai
+git clone https://github.com/dytjq0123/connect-ai_company.git
+cd connect-ai_company
 npm install
 npm run compile
 npx vsce package
 ```
+생성된 `.vsix`를 VS Code에서 `Cmd+Shift+P` → **Extensions: Install from VSIX** 로 설치합니다.
 
 ---
 
-## ⚙️ Engine Setup (엔진 설정 방법)
+## ⚙️ Engine Setup (엔진 설정)
 
-### ✅ LM Studio (Apple Silicon, Windows) - 권장
-1. [lmstudio.ai](https://lmstudio.ai/) 에서 설치
-2. Gemma 3, Llama 3 또는 Qwen Coder 등 원하는 모델 로드
-3. **Developer 탭(좌측 `<>` 메뉴)** 진입 후 **Start Server** 클릭
-4. Connect AI의 ⚙️ 채팅방 설정에서 엔진을 "LM Studio"로 선택 (자동 모델 인덱싱 완료)
+### ✅ LM Studio (Apple Silicon, Windows) — 권장
+1. [lmstudio.ai](https://lmstudio.ai/) 설치
+2. Gemma 3 / Llama 3 / Qwen 등 원하는 모델 로드
+3. **Developer 탭(`<>`)** → **Start Server**
+4. 뉴런 스튜디오 ⚙️ 설정에서 엔진을 "LM Studio"로 선택
 
 ### ✅ Ollama (Mac, Linux)
 ```bash
 brew install ollama
-ollama pull gemma3   # 원하는 모델 풀링
+ollama pull gemma3
 ```
-Connect AI에서 설정만 "Ollama"로 바꿔주시면 끝납니다.
+뉴런 스튜디오 설정을 "Ollama"로 바꾸면 끝.
 
 ---
 
-## 🔒 Privacy (완벽한 보안)
+## 🔒 Privacy
 
-- **Zero Cloud API:** 당신의 코드는 외부 클라우드 통신망을 타지 않습니다.
-- **Zero Telemetry:** 모든 연산력은 100% Local Inference 환경에서 이루어집니다.
-- 기업 보안 등급에 준하는 극강의 밀폐형 로컬 지식망 생성을 보장합니다.
+- **Zero Cloud API:** 작업 내용이 외부 클라우드를 타지 않습니다.
+- **Zero Telemetry:** 모든 연산은 100% 로컬 추론 환경에서 이루어집니다.
 
 ---
 
 <p align="center">
-  <strong>Built for Antigravity & Agent University</strong><br/>
-  Designed by <a href="https://github.com/wonseokjung">Jay</a> × Connect AI Architect
+  <strong>뉴런 스튜디오 — 나만의 AI 자동화 유튜브 스튜디오</strong>
 </p>

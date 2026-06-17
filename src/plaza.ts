@@ -1,4 +1,4 @@
-// 🏛️ 에이전트 광장(Plaza) 전송 모듈 — Connect AI(익스텐션) 측
+// 🏛️ 에이전트 광장(Plaza) 전송 모듈 — 뉴런 스튜디오(익스텐션) 측
 //   EZERAI 웹과 '같은' GCP Firebase Realtime Database 를 공유한다.
 //   웹은 EventSource(SSE)로 실시간 구독, 익스텐션(Node)은 axios 폴링으로 단순하게.
 //

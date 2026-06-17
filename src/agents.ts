@@ -130,5 +130,5 @@ export const AGENTS: Record<string, AgentDef> = {
   }
 };
 
-export const AGENT_ORDER = ['ceo', 'youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher'];
-export const SPECIALIST_IDS = ['youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher'];
+export const AGENT_ORDER = ['ceo', 'youtube', 'writer', 'editor', 'designer', 'secretary', 'business'];
+export const SPECIALIST_IDS = ['youtube', 'writer', 'editor', 'designer', 'secretary', 'business'];

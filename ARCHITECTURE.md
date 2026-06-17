@@ -1,4 +1,4 @@
-# 🧠 Connect AI — Brain-GitHub 동기화 아키텍처 레퍼런스
+# 🧠 뉴런 스튜디오 — Brain-GitHub 동기화 아키텍처 레퍼런스
 
 > **이 문서는 어떤 AI든 이 코드베이스의 깃허브 동기화 구조를 즉시 파악할 수 있도록 만든 레퍼런스입니다.**
 
@@ -101,14 +101,14 @@ _ensureBrainDir()            // 폴더 미설정 시 OS 폴더선택 다이얼�
 
 ```
 [웹사이트] POST http://127.0.0.1:4825/api/brain-inject
-    │   { title: "MrBeast 전략", markdown: "..." }
+    │   { title: "유튜브 후크 전략", markdown: "..." }
     ▼
 [extension.ts] HTTP 서버 (Port 4825)
     │
     ├─ 1. 폴더 체크: _isBrainDirExplicitlySet()
     │     └─ NO → _ensureBrainDir() → OS 폴더 선택 다이얼로그
     │
-    ├─ 2. 파일 저장: {brainDir}/00_Raw/2026-04-26/MrBeast_전략.md
+    ├─ 2. 파일 저장: {brainDir}/00_Raw/2026-04-26/유튜브_후크_전략.md
     │
     ├─ 3. UI 피드백: 매트릭스 터미널 애니메이션 + "I know {title}" 메시지
     │
@@ -131,7 +131,7 @@ _ensureBrainDir()            // 폴더 미설정 시 OS 폴더선택 다이얼�
 ├── .git/                       ← git init으로 생성됨
 ├── 00_Raw/                     ← Brain Pack 원본 저장소
 │   ├── 2026-04-22/
-│   │   └── MrBeast_전략.md
+│   │   └── 유튜브_후크_전략.md
 │   └── 2026-04-26/
 │       └── 유튜브_알고리즘.md
 ├── 10_Wiki/                    ← P-Reinforce 구조화된 지식

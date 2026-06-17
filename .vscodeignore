@@ -17,15 +17,9 @@ system_schema.json
 !README.md
 !assets/**/*.md
 **/*.vsix
+# 모든 런타임 의존성(axios 등)은 esbuild가 out/extension.js 에 번들하므로
+# node_modules 는 vsix 에서 전부 제외 (중복 ~2.5MB 제거).
 node_modules/**
-!node_modules/axios/**
-!node_modules/follow-redirects/**
-!node_modules/form-data/**
-!node_modules/proxy-from-env/**
-!node_modules/mime-db/**
-!node_modules/mime-types/**
-!node_modules/combined-stream/**
-!node_modules/delayed-stream/**
 *.ts
 *.map
 .gitignore
